@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "test": "jest",          
+    "build": "echo 'npm run'" 
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

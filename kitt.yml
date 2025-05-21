@@ -1,0 +1,16 @@
+pipeline:
+  steps:
+    - name: Install dependencies
+      run: npm ci
+
+    - name: Lint code
+      run: npx eslint .
+
+    - name: Run tests
+      run: npm test
+
+    - name: Build extension
+      run: npm run build
+
+    - name: Validate manifest
+      run: npx chrome-extension-manifest-linter manifest.json
