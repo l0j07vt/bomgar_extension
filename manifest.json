@@ -3,9 +3,15 @@
     "name": "Bomgar Session Launcher",
     "version": "1.0",
     "description": "Launch a Bomgar remote support session with one click",
+    "icons": {
+    "16": "assets/image.png",
+    "32": "assets/image.png",
+    "48": "assets/image.png",
+    "128": "assets/image.png"
+  },
     "action": {
-      "default_popup": "popup.html",
-      "default_icon": "image.png"
+      "default_popup": "popup/popup.html",
+      "default_icon": "assets/image.png"
     },
     "host_permissions": [
       "http://*/*",
@@ -15,7 +21,7 @@
     "content_scripts": [
     {
       "matches": ["https://sos.wal-mart.com/*"],
-      "js": ["contentScript.js"]
+      "js": ["./dist/contentScript.bundle.js"]
     }
   ]
   }
