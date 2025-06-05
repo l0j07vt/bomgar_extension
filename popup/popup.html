@@ -2,14 +2,37 @@
 <html>
   <head>
     <style>
-      body { font-family: Arial, sans-serif; padding: 10px; width: 200px; }
-      button { width: 100%; padding: 10px; font-size: 16px; cursor: pointer; }
-      input { width: 100%; padding: 8px; margin-bottom: 10px; font-size: 16px; }
+      body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        padding: 16px;
+        width: 240px;
+        background: #f8f9fa;
+        color: #222;
+      }
+      h3 {
+        margin-top: 0;
+        font-size: 1.2em;
+        color: #0050b3;
+      }
+      button {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+        background: linear-gradient(90deg, #0050b3 0%, #1890ff 100%);
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      button:hover {
+        background: linear-gradient(90deg, #1890ff 0%, #0050b3 100%);
+      }
     </style>
   </head>
   <body>
     <h3>Start Session</h3>
-    <input id="sessionId" type="text" value="123456" hidden/>
     <button id="launchBtn">Open Bomgar</button>
     <script src="/dist/popup.bundle.js"></script>
   </body>

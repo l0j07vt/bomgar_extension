@@ -1,0 +1,10 @@
+setup:
+  featureFlagMap:
+    looperPro: true
+cache:
+  paths:
+    - node_modules
+    - .cache
+environment:
+  NODE_ENV: dev
+  

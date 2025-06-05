@@ -1,20 +1,17 @@
 document.getElementById("launchBtn").addEventListener("click", () => {
-  // const sessionId = document.getElementById("sessionId").value.trim();
-  // For demo: use a static session ID
-  const sessionId = "123456";
-
-  // Example validation: must be exactly 6 digits
-  const isValid = /^\d{6}$/.test(sessionId);
-
-  if (!isValid) {
-    alert("Please enter a valid 6-digit session ID.");
-    return;
+  try {
+      let bomgarUrl = "https://sos.wal-mart.com";
+      chrome.tabs.create({ url: bomgarUrl }, (tab) => {
+        if (chrome.runtime.lastError) {
+          console.error("Tab creation error:", chrome.runtime.lastError);
+          alert("Failed to open Bomgar tab.");
+        } else {
+          console.log("Bomgar tab opened:", tab);
+        }
+      });
+  } catch (err) {
+    console.error("Unexpected error:", err);
+    alert("An unexpected error occurred.");
   }
-
-  // Save sessionId to storage
-  chrome.storage.local.set({ bomgarSessionId: sessionId }, () => {
-    let bomgarUrl = "https://sos.wal-mart.com";
-    chrome.tabs.create({ url: bomgarUrl });
-  });
 });
   

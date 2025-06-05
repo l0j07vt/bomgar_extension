@@ -1,28 +1,28 @@
 {
-    "manifest_version": 3,
-    "name": "Bomgar Session Launcher",
-    "version": "1.0",
-    "description": "Launch a Bomgar remote support session with one click",
-    "icons": {
+  "manifest_version": 3,
+  "name": "Bomgar Session Launcher",
+  "version": "1.0",
+  "description": "Launch a Bomgar remote support session with one click",
+  "icons": {
     "16": "assets/image.png",
     "32": "assets/image.png",
     "48": "assets/image.png",
     "128": "assets/image.png"
   },
-    "action": {
-      "default_popup": "popup/popup.html",
-      "default_icon": "assets/image.png"
-    },
-    "host_permissions": [
-      "http://*/*",
-      "https://*/*"
-    ],
-    "permissions": ["tabs", "storage"],
-    "content_scripts": [
-    {
-      "matches": ["https://sos.wal-mart.com/*"],
-      "js": ["./dist/contentScript.bundle.js"]
-    }
-  ]
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "assets/image.png"
+  },
+  "host_permissions": [
+    "https://sos.wal-mart.com/*"
+  ],
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
   }
+}
+
   
