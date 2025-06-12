@@ -1,19 +1,19 @@
+tools:
+  nodejs: "18.20.0"
+  eslint: "8.0.0"
+  jest: "29.0.0"
+  prettier: "3.0.0"
+  webpack: "5.99.9"
+
 flows:
   default:
-    - name: Install dependencies
-      run: npm ci
-
-    - name: Lint code
-      run: npx eslint .
-
-    - name: Run tests
-      run: npm test
-
-    - name: Build extension
-      run: npm run build:dev
-
-    - name: Validate manifest
-      run: npx chrome-extension-manifest-linter manifest.json
-
-    - name: Upload build artifacts
-      run: looper upload dist/
+    - try:
+        - npm cache clean --force
+        - npm ci
+        - npx eslint .
+        - npm test
+        - npm run build:dev
+        - npx chrome-extension-manifest-linter manifest.json
+        - looper upload dist/
+      catch:
+        - fail($flowErrorMessage)
