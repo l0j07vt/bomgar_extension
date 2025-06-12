@@ -3,7 +3,6 @@ configuration:
   entryPoint: default
   dependencies: []
   arguments: {}
-  templates: []
   processTimeout: "60m"
   debug: true
 
