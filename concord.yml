@@ -3,7 +3,7 @@ configuration:
   entryPoint: default
   dependencies: []
   arguments: {}
-  processTimeout: ""
+  processTimeout: 60
   debug: true
 
 flows:
