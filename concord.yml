@@ -3,7 +3,8 @@ configuration:
   entryPoint: default
   dependencies: []
   arguments: {}
-  processTimeout: 60
+  # processTimeout expects an ISO 8601 duration (e.g., PT5M means 5 minutes)
+  processTimeout: PT5M
   debug: true
 
 flows:
