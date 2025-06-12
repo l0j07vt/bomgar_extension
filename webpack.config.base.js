@@ -2,9 +2,7 @@ const path = require('path');
 
 module.exports = {
   entry: {
-    contentScript: './src/contentScript.js',
-    popup: './src/popup.js',
-    side_panel: './src/side_panel.js'
+    popup: './src/popup.js'
   },
   output: {
     path: path.resolve(__dirname, 'dist'),

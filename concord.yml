@@ -1,0 +1,19 @@
+configuration:
+  runtime: "concord-v2"
+  entryPoint: ""
+  dependencies: ""
+  arguments: ""
+  templates: ""
+  processTimeout: ""
+  debug: true
+
+flows:
+  default:
+  - log: "Hello, Concord User"
+
+triggers:
+  - github:
+    version: 2
+    entryPoint: default
+    conditions: 
+      type: "push"

@@ -1,3 +1,14 @@
+tools:
+  node: '20'
+  npm: '10'
+  eslint: true
+  jest: true
+
+flows:
+  default:
+    jobs:
+      - build
+
 jobs:
   build:
     steps:
