@@ -1,19 +1,19 @@
 configuration:
   runtime: "concord-v2"
-  entryPoint: ""
-  dependencies: ""
-  arguments: ""
-  templates: ""
-  processTimeout: ""
+  entryPoint: default
+  dependencies: []
+  arguments: {}
+  templates: []
+  processTimeout: "60m"
   debug: true
 
 flows:
   default:
-  - log: "Hello, Concord User"
+    - log: "Hello, Concord User"
 
 triggers:
   - github:
-    version: 2
-    entryPoint: default
-    conditions: 
-      type: "push"
+      version: 2
+      entryPoint: default
+      conditions: 
+        type: "push"
