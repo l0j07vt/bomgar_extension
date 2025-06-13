@@ -11,6 +11,6 @@ flows:
         - npm test
         - npm run build:dev
         # - npx chrome-extension-manifest-linter manifest.json
-        - looper upload dist/
+        # - looper upload dist/
       catch:
         - fail($flowErrorMessage)
