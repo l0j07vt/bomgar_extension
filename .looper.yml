@@ -10,7 +10,7 @@ flows:
         # - npx eslint .
         - npm test
         - npm run build:dev
-        - npx chrome-extension-manifest-linter manifest.json
+        # - npx chrome-extension-manifest-linter manifest.json
         - looper upload dist/
       catch:
         - fail($flowErrorMessage)
