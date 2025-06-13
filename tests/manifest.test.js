@@ -1,4 +1,4 @@
-const manifest = require('./manifest.json');
+const manifest = require('../manifest.json');
 
 describe('manifest.json', () => {
   test('has required fields', () => {
