@@ -11,7 +11,7 @@ This extension was designed for enterprise use and can be deployed internally vi
 ## Features
 
 - 🚀 One-click launch of a predefined Bomgar support session landing page
-- 🔒 Minimal permissions: `tabs`, `storage`, and scoped host access
+- 🔒 Minimal permissions: `tabs` and scoped host access
 - 🧱 Complies with Chrome Manifest V3
 - 🛡️ Secure by design with a defined Content Security Policy (CSP)
 - 🧩 Built using HTML, CSS, and JavaScript (Webpack for bundling)
