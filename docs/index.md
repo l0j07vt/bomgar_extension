@@ -1,6 +1,6 @@
 # Privacy Policy for Bomgar Chrome Extension
 
-**Last Updated:** [Current Date]
+**Last Updated:** July 31, 2025
 
 ## Data Collection and Usage
 
@@ -28,7 +28,7 @@ The extension requests the following permissions:
 We may update this privacy policy from time to time. Users will be notified of any material changes through extension updates.
 
 ### Contact Information
-For questions about this privacy policy, contact: [Your Contact Information]
+For questions about this privacy policy, contact: UnifiedToolsServices@wal-mart.com
 
 ## Compliance
 This extension complies with:
