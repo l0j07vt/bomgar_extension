@@ -3,6 +3,7 @@
   "name": "Bomgar Session Launcher",
   "version": "1.0",
   "description": "Launch a Bomgar remote support session with one click",
+  "homepage_url": "https://github.com/l0j07vt/bomgar_extension",
   "icons": {
     "16": "assets/image.png",
     "32": "assets/image.png",
